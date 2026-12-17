@@ -1,0 +1,21 @@
+appId: com.markzhang.jingan
+productName: 镜案
+copyright: Copyright © 2026 Mark Zhang
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - package.json
+extraResources:
+  - from: resources/skills
+    to: skills
+  - from: build/icon.png
+    to: icon.png
+asar: true
+npmRebuild: false
+win:
+  executableName: Jingan
+  target:
+    - zip
+  artifactName: Jingan-${version}-windows-x64.${ext}

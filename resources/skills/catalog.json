@@ -1,0 +1,268 @@
+{
+  "starsCheckedOn": "2026-12-16",
+  "repos": {
+    "blader/humanizer": {
+      "stars": 81170,
+      "license": "MIT",
+      "pushed": "2026-12-13"
+    },
+    "coreyhaines31/marketingskills": {
+      "stars": 66582,
+      "license": "MIT",
+      "pushed": "2026-12-16"
+    },
+    "danielmiessler/Fabric": {
+      "stars": 44943,
+      "license": "MIT",
+      "pushed": "2026-12-16"
+    },
+    "charlie947/social-media-skills": {
+      "stars": 4954,
+      "license": "MIT",
+      "pushed": "2026-10-18"
+    },
+    "social-media-skills/skills": {
+      "stars": 592,
+      "license": "MIT",
+      "pushed": "2026-10-15"
+    },
+    "anthropics/skills": {
+      "stars": 208488,
+      "license": null,
+      "pushed": "2026-12-04"
+    }
+  },
+  "skills": [
+    {
+      "id": "builtin-benchmark-v2",
+      "name": "短视频文案技能库 v2",
+      "origin": "builtin",
+      "file": "builtin/benchmark-v2.md",
+      "sourceUrl": "",
+      "license": "张科提供的材料，随应用预置",
+      "stars": null,
+      "starsCheckedOn": null,
+      "why": "你整理的 9 个对标账号和蹭热点 SOP。生成时勾选才会整篇送入；对标卡片可以单独选用。"
+    },
+    {
+      "id": "builtin-huabingshi",
+      "name": "职业画饼师 · 完整分析",
+      "origin": "builtin",
+      "file": "builtin/huabingshi.md",
+      "sourceUrl": "https://weixin.qq.com/sph/AZ2P2wcwEX",
+      "license": "张科提供的材料，随应用预置",
+      "stars": null,
+      "starsCheckedOn": null,
+      "why": "你对「新三百六十行——职业画饼师」的拆解。选情景短剧风格时，应用会按这里的方法写对白，而不是讲解口播。"
+    },
+    {
+      "id": "gh-ms-copywriting",
+      "name": "Copywriting",
+      "origin": "github",
+      "file": "github/marketingskills/copywriting/SKILL.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
+      "license": "MIT",
+      "stars": 66582,
+      "starsCheckedOn": "2026-12-16",
+      "why": "营销技能库里的文案方法。主张必须能被材料支撑，没有证据就不要写上去。"
+    },
+    {
+      "id": "gh-ms-copy-editing",
+      "name": "Copy editing",
+      "origin": "github",
+      "file": "github/marketingskills/copy-editing/SKILL.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
+      "license": "MIT",
+      "stars": 66582,
+      "starsCheckedOn": "2026-12-16",
+      "why": "同一库的改写和收紧，用来去掉空话，不把意思改掉。"
+    },
+    {
+      "id": "gh-ms-ad-creative",
+      "name": "Ad creative",
+      "origin": "github",
+      "file": "github/marketingskills/ad-creative/SKILL.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ad-creative/SKILL.md",
+      "license": "MIT",
+      "stars": 66582,
+      "starsCheckedOn": "2026-12-16",
+      "why": "钩子、标题和广告开头，覆盖 Meta、LinkedIn、TikTok。没有实验数据就不要编效果。"
+    },
+    {
+      "id": "gh-ms-social",
+      "name": "Social content",
+      "origin": "github",
+      "file": "github/marketingskills/social/SKILL.md",
+      "sourceUrl": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/social/SKILL.md",
+      "license": "MIT",
+      "stars": 66582,
+      "starsCheckedOn": "2026-12-16",
+      "why": "有机社媒文案，包含 X、LinkedIn、Instagram、Facebook 和短视频脚本。"
+    },
+    {
+      "id": "gh-humanizer",
+      "name": "Humanizer",
+      "origin": "github",
+      "file": "github/humanizer/SKILL.md",
+      "sourceUrl": "https://github.com/blader/humanizer/blob/main/SKILL.md",
+      "license": "MIT",
+      "stars": 81170,
+      "starsCheckedOn": "2026-12-16",
+      "why": "改写类技能里星数很高的一个。去掉生成腔，不改变原意。它主要针对英文；中文成稿仍按短句和观点来写。"
+    },
+    {
+      "id": "gh-charlie-hook",
+      "name": "Hook generator",
+      "origin": "github",
+      "file": "github/social-media-skills-charlie/hook-generator/SKILL.md",
+      "sourceUrl": "https://github.com/charlie947/social-media-skills/blob/main/skills/hook-generator/SKILL.md",
+      "license": "MIT",
+      "stars": 4954,
+      "starsCheckedOn": "2026-12-16",
+      "why": "社媒钩子。只用提供的数字和真实经历，不编人设。"
+    },
+    {
+      "id": "gh-charlie-post",
+      "name": "Post writer",
+      "origin": "github",
+      "file": "github/social-media-skills-charlie/post-writer/SKILL.md",
+      "sourceUrl": "https://github.com/charlie947/social-media-skills/blob/main/skills/post-writer/SKILL.md",
+      "license": "MIT",
+      "stars": 4954,
+      "starsCheckedOn": "2026-12-16",
+      "why": "LinkedIn 帖的写法，适合英文职业账号。"
+    },
+    {
+      "id": "gh-charlie-formatter",
+      "name": "Post formatter",
+      "origin": "github",
+      "file": "github/social-media-skills-charlie/post-formatter/SKILL.md",
+      "sourceUrl": "https://github.com/charlie947/social-media-skills/blob/main/skills/post-formatter/SKILL.md",
+      "license": "MIT",
+      "stars": 4954,
+      "starsCheckedOn": "2026-12-16",
+      "why": "把一段材料收成可发布的帖，结构包括 PAS、AIDA、BAB。"
+    },
+    {
+      "id": "gh-sms-short",
+      "name": "Short-form video script",
+      "origin": "github",
+      "file": "github/social-media-skills/short-form-video-script/SKILL.md",
+      "sourceUrl": "https://github.com/social-media-skills/skills/blob/main/skills/short-form-video-script/SKILL.md",
+      "license": "MIT",
+      "stars": 592,
+      "starsCheckedOn": "2026-12-16",
+      "why": "专门写短视频脚本：钩子、口播、画面和节奏。这个库星数不高，但这项技能直接对口。"
+    },
+    {
+      "id": "gh-sms-hook",
+      "name": "Hook writer",
+      "origin": "github",
+      "file": "github/social-media-skills/hook-writer/SKILL.md",
+      "sourceUrl": "https://github.com/social-media-skills/skills/blob/main/skills/hook-writer/SKILL.md",
+      "license": "MIT",
+      "stars": 592,
+      "starsCheckedOn": "2026-12-16",
+      "why": "第一句和前三秒。"
+    },
+    {
+      "id": "gh-sms-caption",
+      "name": "Caption writer",
+      "origin": "github",
+      "file": "github/social-media-skills/caption-writer/SKILL.md",
+      "sourceUrl": "https://github.com/social-media-skills/skills/blob/main/skills/caption-writer/SKILL.md",
+      "license": "MIT",
+      "stars": 592,
+      "starsCheckedOn": "2026-12-16",
+      "why": "各平台配文，不把同一段话原样贴到所有账号。"
+    },
+    {
+      "id": "gh-sms-repurpose",
+      "name": "Cross-platform repurposing",
+      "origin": "github",
+      "file": "github/social-media-skills/cross-platform-repurposing/SKILL.md",
+      "sourceUrl": "https://github.com/social-media-skills/skills/blob/main/skills/cross-platform-repurposing/SKILL.md",
+      "license": "MIT",
+      "stars": 592,
+      "starsCheckedOn": "2026-12-16",
+      "why": "同一事实改成各平台的原生版本，对应多账号生成。"
+    },
+    {
+      "id": "gh-sms-thread",
+      "name": "Thread writer",
+      "origin": "github",
+      "file": "github/social-media-skills/thread-writer/SKILL.md",
+      "sourceUrl": "https://github.com/social-media-skills/skills/blob/main/skills/thread-writer/SKILL.md",
+      "license": "MIT",
+      "stars": 592,
+      "starsCheckedOn": "2026-12-16",
+      "why": "X 线程：一条线索，而不是把长文硬切。"
+    },
+    {
+      "id": "gh-sms-tiktok",
+      "name": "TikTok script",
+      "origin": "github",
+      "file": "github/social-media-skills/tiktok-script/SKILL.md",
+      "sourceUrl": "https://github.com/social-media-skills/skills/blob/main/skills/tiktok-script/SKILL.md",
+      "license": "MIT",
+      "stars": 592,
+      "starsCheckedOn": "2026-12-16",
+      "why": "TikTok 脚本。这个账号默认关闭，打开之后可以用。"
+    },
+    {
+      "id": "gh-fabric-improve",
+      "name": "Improve writing",
+      "origin": "github",
+      "file": "github/fabric/improve_writing/system.md",
+      "sourceUrl": "https://github.com/danielmiessler/Fabric/blob/main/data/patterns/improve_writing/system.md",
+      "license": "MIT",
+      "stars": 44943,
+      "starsCheckedOn": "2026-12-16",
+      "why": "改写并保持原语言、原意。"
+    },
+    {
+      "id": "gh-fabric-translate",
+      "name": "Translate",
+      "origin": "github",
+      "file": "github/fabric/translate/system.md",
+      "sourceUrl": "https://github.com/danielmiessler/Fabric/blob/main/data/patterns/translate/system.md",
+      "license": "MIT",
+      "stars": 44943,
+      "starsCheckedOn": "2026-12-16",
+      "why": "按语言代码翻译。应用另外要求：事实不变，面向当地读者改写，不逐句硬译。"
+    },
+    {
+      "id": "gh-fabric-zh-news",
+      "name": "中文新闻编译",
+      "origin": "github",
+      "file": "github/fabric/chinese_news_translate/system.md",
+      "sourceUrl": "https://github.com/danielmiessler/Fabric/blob/main/data/patterns/chinese_news_translate/system.md",
+      "license": "MIT",
+      "stars": 44943,
+      "starsCheckedOn": "2026-12-16",
+      "why": "把英文事实写成中文新闻语体，明确不得添加或删减重要信息。"
+    },
+    {
+      "id": "gh-fabric-zh-summary",
+      "name": "中文压缩",
+      "origin": "github",
+      "file": "github/fabric/chinese_article_summary/system.md",
+      "sourceUrl": "https://github.com/danielmiessler/Fabric/blob/main/data/patterns/chinese_article_summary/system.md",
+      "license": "MIT",
+      "stars": 44943,
+      "starsCheckedOn": "2026-12-16",
+      "why": "把长材料压短，不添加原文没有的信息。"
+    },
+    {
+      "id": "gh-fabric-micro",
+      "name": "Micro summary",
+      "origin": "github",
+      "file": "github/fabric/create_micro_summary/system.md",
+      "sourceUrl": "https://github.com/danielmiessler/Fabric/blob/main/data/patterns/create_micro_summary/system.md",
+      "license": "MIT",
+      "stars": 44943,
+      "starsCheckedOn": "2026-12-16",
+      "why": "把材料收成很短的句子。成稿仍按本应用的结构输出，不照它的栏目名。"
+    }
+  ]
+}
